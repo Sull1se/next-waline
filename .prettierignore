@@ -1,0 +1,8 @@
+dist/
+.yarn/
+.next/
+yarn.lock
+coverage/
+demo/next-env.d.ts
+demo/.next/
+demo/dist/

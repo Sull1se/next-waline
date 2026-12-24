@@ -1,0 +1,107 @@
+.nw {
+  --nw-line: color-mix(in srgb, currentColor 21%, transparent);
+  --nw-primary: var(--nw-accent, light-dark(#194d83, #a8ccff));
+  font:
+    1rem/1.55 system-ui,
+    sans-serif;
+  color: inherit;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+.nw * {
+  box-sizing: border-box;
+}
+.nw .nw-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  flex-wrap: wrap;
+}
+.nw h2 {
+  margin: 0 auto 0 0;
+  font-size: 1.25em;
+}
+.nw :is(input, select, button, textarea) {
+  color: inherit;
+  font: inherit;
+  border: 1px solid var(--nw-line);
+  background: transparent;
+  border-radius: var(--nw-radius, 0.5em);
+  padding: 0.45em 0.8em;
+}
+.nw button,
+.nw select {
+  cursor: pointer;
+  font-size: 0.9em;
+}
+.nw button:enabled:hover {
+  border-color: var(--nw-primary);
+}
+.nw button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.nw button[type='submit'] {
+  background: var(--nw-primary);
+  color: var(--nw-on-accent, light-dark(white, #092540));
+  padding: 0.65em 1.1em;
+  font-weight: 600;
+}
+.nw :focus-visible {
+  outline: 2px solid var(--nw-primary);
+  outline-offset: 3px;
+}
+.nw .nw-thread,
+.nw form {
+  border-top: 1px solid var(--nw-line);
+  margin-block-start: 1.3em;
+  padding-block-start: 1.3em;
+}
+.nw .nw-replies {
+  border-inline-start: 2px solid var(--nw-line);
+  margin-inline-start: 1em;
+  padding-inline-start: 1em;
+}
+.nw .nw-replies article {
+  margin-top: 1em;
+}
+.nw .nw-message {
+  margin-block: 0.5em;
+}
+.nw .nw-message p {
+  margin-block: 0.4em;
+}
+.nw pre {
+  white-space: pre-wrap;
+}
+.nw a,
+.nw small {
+  color: var(--nw-primary);
+}
+.nw time {
+  font-size: 0.85em;
+}
+.nw fieldset {
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  margin: 0;
+}
+.nw label {
+  display: block;
+  flex: 1 1 14em;
+  font-size: 0.93em;
+  min-width: 0;
+}
+.nw :is(input, textarea) {
+  display: block;
+  width: 100%;
+  font-size: 1rem;
+  margin-block: 0.4em 1.1em;
+}
+.nw textarea {
+  resize: vertical;
+}
+.nw [role='alert'] {
+  font-weight: 600;
+}
